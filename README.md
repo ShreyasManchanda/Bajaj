@@ -1,14 +1,17 @@
 # BFHL Node Hierarchy Analyzer
 
-Full-stack OA submission using Python (FastAPI) + HTML/CSS/JS.
+Name : Shreyas Manchanda
+College: SRMIST KTR
+Roll Number : RA2311003011185
 
-The API accepts an array of node relationships like `A->B`, validates input, builds hierarchy groups, detects cycles, and returns a structured response with summary metrics. The frontend provides a simple input form and renders the response in readable cards/tree blocks.
+Round 1 Bajaj Finserv Health Limited submission.
+This app accepts node edges like `A->B`, validates them, builds hierarchy groups, detects cycles, and returns the required `/bfhl` JSON response.  
+Frontend is included to test inputs quickly from browser.
 
-## Tech Stack
-
-- Backend: FastAPI
-- Frontend: Static HTML/CSS/JavaScript (served by FastAPI)
-- Testing: pytest + FastAPI TestClient
+## Stack
+- FastAPI (Python)
+- HTML/CSS/JavaScript
+- pytest
 
 ## Approach
 
@@ -68,18 +71,7 @@ Response fields:
 ```bash
 python -m pytest -q
 ```
+## Deployment
 
-## Submission Checklist
-
-1. Update identity fields in `main.py` (`user_id`, `email_id`, `college_roll_number`).
-2. Run tests and verify `POST /bfhl` manually once.
-3. Deploy backend and verify CORS from another origin.
-4. Submit:
-   - Hosted API base URL
-   - Hosted frontend URL
-   - Public GitHub repository URL
-
-## Deployment Placeholders
-
-- Backend URL: `https://<your-backend-domain>`
-- Frontend URL: `https://<your-frontend-domain>`
+- Backend URL: `https://bajaj-n28s.onrender.com`
+- Frontend URL: `https://bajaj-n28s.onrender.com`
